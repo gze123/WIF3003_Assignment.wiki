@@ -1,6 +1,6 @@
 
 ***
-* Group formation
+* [Group Formation](https://github.com/gze123/WIF3003_Assignment/wiki/Group-formation)
 * Project Planning
 * Selection of development tool
 * Progress of project
