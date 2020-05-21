@@ -4,13 +4,4 @@ Tutorial Group: 3 Lecturer: Associate Prof. Dr. Chiew Thiam Kian
 
 Team members:
 
-NAME || MATRIC NUMBER 
-
-GAN ZIY EN 17109203/1
-
-ENG TZE QIAN 17146837/1
-
-ANG CHUN WAH 17159129/1
-
-TEO XINYI 17122278/1
-![A](https://photos.google.com/search/_tra_/photo/AF1QipN5ixsqE16Y-DukPYZvKVpA9OLlcDLYsGJBG4SZ)
+![a](https://lh3.googleusercontent.com/qyhOwklEGxq7mNuu3c3a8BpW2vyknGrX2FXA14OZx7QcnNg5nwUVylwqloaAfdHbeYAAOhPuQVkN9jjGnvpmQCrVLlQfZmsgMtE4ytJ_1DLpK4iBOc3QYPgUru1OAqM6DQsJnmlrvZ_EANY_vFfYnhcFLvQIHU8pjvIP03zw11gecny8KPZQ9jvmty9QYhNoIaxdb73k_sNUMLVv7MErQ6DlOe_cWty_ofLkvU8XxHqooPpnVLVVkMwXSmyHEaLo9-Y4halw9TLU1U-9ZgKOMVRaRVUfdE-g_n57nE3TI-5SoKPlS35Grty32kpR-HRf_H64ck99-cCP0ODxAhzeleImaG3bge7BpV3_egqBsdWSBAQhoZbblG9PT8JBqhEFpCpUGpMjwfNHLcc2hle8keVUpXExGbJjt_T8YgdLiHzu7SLzlpgq9a6CH45wiJS2kbTMg-v8Lp2IfA0m98iy8YDHpIPVutoE9MHi6nyDzDlVafnh2KcEhKrLoEyt5J0D4XFGvGxKflqCG019x6qIke3zo-G74848dh7tf-TfAjXyckVbaG15QETrVkOSW8l1TYLdlrK_dOgTRuZDG_m5sVDgJyNKj11mbwaNYcdlbguayIX1DeRpzpwtnZbr0PRxsr2qoEo1gNkKyGi4lhR4_TJLcz7KxI7DeMGbaMa7yyvvhNIbXB_I036m4IF_=w518-h184-no)
