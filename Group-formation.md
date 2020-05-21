@@ -1,8 +1,18 @@
-Group/team formation, responsibility and contribution of each member
-* Ziy En :  Distribute the task to each member and plan the project according date
-* Chun Wah : Review on the code, Testing
-* Tze Qian : Design the algorithm for the system
-* Xinyi: Record the progress of development every week 
 
-`(All involve in coding)
-` 
+# # 1.0 Team Formation and Roles
+ GAN ZIY EN 
+* Distribute the task among group members.
+* Track the progress of the project.
+* Maintain code readability.
+
+ENG TZE QIAN 
+* Responsible in program design and algorithms.
+* Visualisation of the process by drawing edges out.
+
+ANG CHUN WAH 
+* Research for efficient data representation and processing.
+* Visualisation of end results.
+
+TEO XINYI
+* Record the progress of the program, minutes of the meeting.
+* Document the project in the wiki.
