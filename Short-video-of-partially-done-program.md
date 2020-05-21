@@ -1,1 +1,1 @@
-<video src="video.mp4" poster="poster.jpg" width="320" height="200" controls preload></video>
+<video src="https://www.youtube.com/watch?v=ZHNqLc2DFS4" poster="poster.jpg" width="320" height="200" controls preload></video>
