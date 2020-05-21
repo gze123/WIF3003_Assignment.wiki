@@ -11,9 +11,6 @@ No | Issue |Solution
 
     Solution: Using executorService timeout but the Future object will cancel the thread and not be able to get 
     information from the thread. 
- 4. Issue: Confused about perform the lock at the method checking point or lock the points itself.
-
-    Pending solution: Get further clarification from the lecturer. 
- 5. Issue: Encounter difficulty when merging code, some code is missing and the idea outcome is not displayed.
+ 4. Issue: Encounter difficulty when merging code, some code is missing and the idea outcome is not displayed.
 
     Solution: Each work on a separate branch and select the branch which works the best. Then merge into the master branch.
