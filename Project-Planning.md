@@ -1,4 +1,3 @@
-
 1. Project Timeline
 
 First Phase (Week 9)
