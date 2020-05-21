@@ -1,0 +1,7 @@
+* [Group formation](googl)
+* [Project planning](goog)
+* [Selection of development tool](goog)
+* [Progress of project](goog)
+* [Program design](goog)
+* [Issues encountered and solutions](goog)
+* [Short demo video of the partially done program ](gog)
