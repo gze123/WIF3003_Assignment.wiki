@@ -1,6 +1,7 @@
 
-# # 1.0 Team Formation and Roles
- GAN ZIY EN 
+# 1.0 Team Formation and Roles
+
+GAN ZIY EN 
 * Distribute the task among group members.
 * Track the progress of the project.
 * Maintain code readability.
