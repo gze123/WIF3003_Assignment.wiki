@@ -19,3 +19,16 @@ No | Issue |Solution
 
 ***
 ### Phase 2
+1. Issue: Unable to pass the user input data into the the application module.
+
+   Solution: Implement MVC pattern so that the data input from the user in the view and pass it to the controller. The 
+   controller acts on both the model and view. It controls the data flow into the model object and updates the view 
+   whenever data changes. It keeps view and model separate.
+
+2. Issue: Future not able to get the results(catch Cancellation exception) of each thread if timeout is called by the 
+   executor.
+
+   Solution: Instead of using Future object to get the results, refer to the EdgeWorker object to get the results of each 
+   thread.
+
+
