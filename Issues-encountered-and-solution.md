@@ -1,4 +1,5 @@
 No | Issue |Solution 
+### Phase 1
  1. Issue: Display the number of edges each thread was successfully created.
 
     Solution: Use the Callable interface instead of Runnable. Callable call() method allows returning a result on 
@@ -14,3 +15,7 @@ No | Issue |Solution
  4. Issue: Encounter difficulty when merging code, some code is missing and the idea outcome is not displayed.
 
     Solution: Each work on a separate branch and select the branch which works the best. Then merge into the master branch.
+
+
+***
+### Phase 2
