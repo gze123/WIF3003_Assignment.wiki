@@ -9,3 +9,10 @@ Java is a high-level programming language originally developed by Sun Microsyste
 * Github
 
 GitHub is a website and cloud-based service that helps developers store and manage their code, as well as track and control changes to their code. GitHub’s interface is user-friendly enough so even novice coders can take advantage of Git. Without GitHub, using Git generally requires a bit more technical savvy and use of the command line. Version control of Git helps developers track and manage changes to a software project’s code. 
+
+
+***
+* JavaFX
+
+JavaFX is a software platform for creating and delivering desktop applications, as well as rich Internet applications that can run across a wide variety of devices. JavaFX is intended to replace Swing as the standard GUI library for Java SE, but both will be included for the foreseeable future. 
+In phase 2, we use JavaFX to draw the UI to accept the input from the user, and visualise the process and result to the user.
