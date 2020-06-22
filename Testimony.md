@@ -1,4 +1,7 @@
 # Ang Chun Wah
+Original I was planned to work on the part of create edge worker algorithm only. However, my leader would like all the team members to involved through the whole assignment. We might not directly handle other part but at least we will be included during the discussion. At last, I involved in the part of the edge worker logic and visualization of result. I created the edge worker class which act as a worker thread to create edge using two selected points and make sure each of the point is not selected by two or more threads at the same time. 
+
+During this assignment, I have learnt how to apply the concept of concurrent programming to solve a concurrent problem especially about the lock of resources using the synchronized keyword. It should be lock on the correct shared resources. If a wrong resource is lock, it might cause the problem is solving in an incorrect way and failed to perform and take the benefit of concurrent ways. In additional, I have also learnt about some basic JavaFx GUI from other members. I would like to thank to Dr Chiew for his guidance and all the group member for their contribution in this assignment. 
 
 
 ***
