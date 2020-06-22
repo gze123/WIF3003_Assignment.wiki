@@ -5,3 +5,4 @@
 * [Program design](https://github.com/gze123/WIF3003_Assignment/wiki/Program-design)
 * [Issues encountered and solutions](https://github.com/gze123/WIF3003_Assignment/wiki/Issues-encountered-and-solution)
 * [Short demo video of the partially done program ](https://github.com/gze123/WIF3003_Assignment/wiki/Short-video-of-partially-done-program)
+* [Testimony](https://github.com/gze123/WIF3003_Assignment/wiki/Testimony)
