@@ -17,3 +17,4 @@ Lastly, I would like to thanks to my group members for giving full commitments t
 ***
 
 # Teo Xinyi
+My leader make sure everyone to be involve in coding so each member wrote our own code at first according to the questions given. I spend almost 5 days to come out with the code satisfy with the question. So we all had an online meeting through teams to review on each person code and they found out that my coding style wasn't really the best as the code was not organised. So we decided to pick 2 of the best and continue implementing the UI. Then I was assigned to update the progress on the wiki every week and also visualise the input for the program. I have a better understand in the concurrent programming especially lock and synchronisation as I spend most of my time on solving this problem during the implementation. Then I've learned that code style is very important to make sure every developers understand my code.
