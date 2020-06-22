@@ -7,7 +7,7 @@ During this assignment, I have learnt how to apply the concept of concurrent pro
 ***
 
 # Eng Tze Qian
-
+I have learned a lot throughout this group assignment. I was responsible for the program design and user interface of the program and also creating the visualization of the process of drawing edges. My knowledge for java user interface is limited and i had to learn more to complete my task. Luckily my team members provided me some learning resources for JavaFx. I have also learned the concept of Java MVC pattern and had implement it in the program for the integration of the program logic and user interface. Besides JavaFx and MVC, i gained more knowledge about concurrent programming thanks to this assignment.Lastly, I would like to thank my team members for their guidance and contribution to this assignment.    
 ***
 
 # Gan Ziy En
