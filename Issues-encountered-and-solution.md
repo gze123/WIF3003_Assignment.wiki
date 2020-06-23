@@ -31,4 +31,5 @@ No | Issue |Solution
    Solution: Instead of using Future object to get the results, refer to the EdgeWorker object to get the results of each 
    thread.
 
-
+### Final phase
+All previous phases issues are solved.
